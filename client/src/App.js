@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { io } from 'socket.io-client';
 import './App.css';
 
-const socket = io('http://localhost:5000');
+const socket = io('https://realtime-chat-app-backend-7tok.onrender.com');
 
 function App() {
   const [isConnected, setIsConnected] = useState(false);
