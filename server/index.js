@@ -4,7 +4,7 @@ const { Server } = require('socket.io');
 const cors = require('cors');
 require('dotenv').config();
 const mongoose = require('mongoose');
-const Message = require('./models/Message');
+const Message = require('./models/message');
 
 const app = express();
 app.use(cors());
